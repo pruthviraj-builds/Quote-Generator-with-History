@@ -1,0 +1,20 @@
+:root { --ink: #1d1d1f; --muted: #6b6b70; --line: #e3e3e6; --bg: #f7f7f8; --accent: #2f6fde; --ok: #2e7d32; --bad: #c62828; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 0 0 16px; font-size: 1.8rem; }
+label { display: block; margin: 12px 0 4px; font-weight: 600; }
+input, textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; background: #fff; }
+textarea { resize: vertical; }
+button { margin-top: 12px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; font: 600 1rem/1 inherit; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.error { color: var(--bad); }
+.muted { color: var(--muted); font-size: .9rem; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 10px 0; }
+li small { display: block; color: var(--muted); }
+.quote { margin: 0 0 8px; padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+.quote blockquote { margin: 0; font-size: 1.25rem; }
+.quote figcaption { margin-top: 8px; color: var(--muted); }
+.quote figcaption::before { content: "- "; }
+#history li small { margin-top: 4px; }
